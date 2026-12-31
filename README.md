@@ -7,3 +7,4 @@ to automate continuous integration.
 
 The pipeline runs on every push
 and pull request.
+
