@@ -1,0 +1,20 @@
+
+name: Main CI Pipeline
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Display CI message
+        run: echo "CI Running Successfully"
+
+      - name: Check repository files
+        run: ls -la
